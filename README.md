@@ -25,10 +25,12 @@ L'application a d'abord été développée en mode console, puis migrée vers un
 1. Un compilateur C (GCC / MinGW).
 2. La bibliothèque **Raylib** (téléchargeable sur raylib.com).
 
+##  Auteur
+[MOLKA KOUKI]
+Étudiante en 1ère année Cycle Ingénieur - UNIVERSITE SESAME
+
 ##  Comment compiler et exécuter
 ```bash
 gcc main.c salles.c reservations.c fichiers.c utils.c -o gestion_reservations.exe -I C:/raylib/raylib/src -L C:/raylib/raylib/src -lraylib -lopengl32 -lgdi32 -lwinmm
 .\gestion_reservations.exe
 
-[MOLKA KOUKI]
-Étudiante en 1ère année Cycle Ingénieur - UNIVERSITE SESAME
