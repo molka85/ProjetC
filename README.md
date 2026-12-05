@@ -1,6 +1,6 @@
 #  Système de Gestion de Réservations - UNIVERSITE SESAME
 
-Projet réalisé dans le cadre de la matière de **Programmation en C** (1ère année Cycle Ingénieur à l'ENSIA).
+Projet réalisé dans le cadre de la matière de **Programmation en C** (1ère année Cycle Ingénieur à SESAME).
 
 ##  Description
 Ce programme est une application complète de gestion de réservations de salles pour de petites entreprises ou des espaces de coworking. 
