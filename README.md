@@ -1,4 +1,4 @@
-#  Système de Gestion de Réservations - ENSIA
+#  Système de Gestion de Réservations - UNIVERSITE SESAME
 
 Projet réalisé dans le cadre de la matière de **Programmation en C** (1ère année Cycle Ingénieur à l'ENSIA).
 
